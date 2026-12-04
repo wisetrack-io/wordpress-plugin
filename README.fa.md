@@ -2,7 +2,7 @@
 
 # پلاگین WiseTrack برای وردپرس
 
-> **نسخهٔ پلاگین:** 1.2.0 · **SDK داخل بسته:** WiseTrack Web SDK 2.4.0 · **پیش‌نیاز:** وردپرس 6.2+، PHP 7.4+ (برای فروشگاه: ووکامرس 8.0+) · **مجوز:** GPL-2.0-or-later
+> **نسخهٔ پلاگین:** 1.2.1 · **SDK داخل بسته:** WiseTrack Web SDK 2.5.0 · **پیش‌نیاز:** وردپرس 6.2+، PHP 7.4+ (برای فروشگاه: ووکامرس 8.0+) · **مجوز:** GPL-2.0-or-later
 >
 > 🇬🇧 English version: [`README.md`](README.md)
 
@@ -1127,7 +1127,7 @@ add_filter( 'wisetrack_integrations', function ( $list ) {
 | نسخه | تغییر |
 |---|---|
 | 1 ← 2 | جست‌وجو و ۴۰۴ از `smart_events.search` / `page_not_found` (buildهای 0.1) به یکپارچه‌سازی `wordpress` منتقل شدند |
-| 2 ← 3 | مقصد تبدیل واحد `EHT` ← `ETH` (1.0.1) |
+| 2 ← 3 | به‌روزرسانی مقصد تبدیل واحدها (1.0.1) |
 | 3 ← 4 | جست‌وجو و ۴۰۴ به `smart_events.search` / `page_not_found` برگشتند (اگر یکپارچه‌سازی وردپرس آن‌ها را می‌فرستاد روشن می‌مانند؛ نام سفارشی حفظ نمی‌شود). قوانین ایونت: `label` و `notes` ← `description` (هنگام خواندن، برای فایل‌های درون‌ریزی هم) (1.1.0) |
 
 <div dir="ltr">
@@ -1161,7 +1161,7 @@ add_filter( 'wisetrack_migrate_settings', function ( $settings, $from ) {
 | | ناهمخوانی محیط | پنل و پلاگین هر دو Sandbox یا هر دو Production باشند |
 | | انتظار برای رضایت | بنر را تأیید کنید؛ `WiseTrackWP.status()` مقدار `waiting_consent` برمی‌گرداند |
 | | دامنه ثبت نشده | دامنه را برای اپ ثبت کنید (`Application not found`) |
-| `WiseTrackWP` تعریف نشده | مسیر/نقش مستثنا، «ردیابی نشود»، آدرس پیش‌نمایش صفحه‌ساز، یا حذف اسکریپت توسط بهینه‌ساز | مستثناها را بررسی کنید؛ *سازگاری با بهینه‌سازها* را روشن و کش‌ها را پاک کنید |
+| `WiseTrackWP` تعریف نشده | نقش مستثنا، «ردیابی نشود»، آدرس پیش‌نمایش صفحه‌ساز، یا حذف اسکریپت توسط بهینه‌ساز (مسیرهای مستثنا اسکریپت را لود می‌کنند) | مستثناها را بررسی کنید؛ *سازگاری با بهینه‌سازها* را روشن و کش‌ها را پاک کنید |
 | وضعیت `blocked` | افزونهٔ ضدتبلیغ / حریم خصوصی یا CSP | بدون افزونه‌ها آزمایش کنید؛ `*.wisetrack.io` را به `connect-src` اضافه کنید |
 | قوانین قدیمی هنوز اجرا می‌شوند | کش صفحه یا CDN | CDN را پاک کنید (کش‌های پشتیبانی‌شده خودکار پاک می‌شوند) |
 | ایونت نیامده یا نامش تغییر کرده | sanitizer آن را نرمال یا حذف کرده | پنل اشکال‌زدایی قبل/بعد و دلیل حذف را نشان می‌دهد |
@@ -1260,7 +1260,7 @@ npm run test:e2e         # Playwright against the wp-env tests site
 <div dir="ltr">
 
 ```bash
-bin/sync-sdk.sh 2.4.0                              # refresh the bundled SDK (published npm package only)
+bin/sync-sdk.sh 2.5.0                              # refresh the bundled SDK (published npm package only)
 bin/bump-version.sh --plugin 1.0.2 --sdk 2.3.3     # bump plugin and/or SDK version everywhere
 bin/build-zip.sh private                           # or: wporg → dist/wisetrack-<version>-<flavor>.zip
 bin/release.sh                                     # checks, both zips, publish to GitHub Releases

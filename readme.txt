@@ -4,7 +4,7 @@ Tags: analytics, attribution, woocommerce, events, tracking
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,6 +98,10 @@ The plugin's own script is under 12 KB gzipped, loads with `defer` in the footer
 
 == Changelog ==
 
+= 1.2.1 =
+* Bundles WiseTrack Web SDK 2.5.0, which separates sandbox data, browser storage, and queued requests from production.
+* The admin connection test preserves existing browser tracking data.
+
 = 1.2.0 =
 * New: diagnostics support for AI-assisted integration.
 * Fix: link click tracking.
@@ -112,7 +116,7 @@ The plugin's own script is under 12 KB gzipped, loads with `defer` in the footer
 = 1.0.1 =
 * The plugin version is reported to WiseTrack with SDK requests.
 * WiseTrack Web SDK 2.3.2.
-* Fixed: Ethereum revenue uses the currency code ETH; existing currency conversions are updated automatically.
+* Fixed: Revenue currency fix; existing currency conversions are updated automatically.
 * Persian admin screens, editor panels and visual picker use the Vazirmatn font.
 * New admin menu icon.
 
@@ -125,6 +129,9 @@ The plugin's own script is under 12 KB gzipped, loads with `defer` in the footer
 
 == Upgrade Notice ==
 
+= 1.2.1 =
+Updates the bundled Web SDK to 2.5.0. Sandbox tracking uses separate browser storage and may register a new sandbox install.
+
 = 1.2.0 =
 Diagnostics support for AI-assisted integration and a link click tracking fix.
 
@@ -132,7 +139,7 @@ Diagnostics support for AI-assisted integration and a link click tracking fix.
 New smart events for scroll depth and time on page when visitors leave. Site search and 404 become smart events (kept on where they were sent; custom names are reset). Event labels become descriptions automatically.
 
 = 1.0.1 =
-Reports the app framework as WordPress, bundles WiseTrack Web SDK 2.3.2 and fixes Ethereum (ETH) revenue.
+Reports the app framework as WordPress, bundles WiseTrack Web SDK 2.3.2 and fixes a revenue currency.
 
 = 1.0.0 =
 First stable release. Settings from 0.x test builds are migrated automatically.

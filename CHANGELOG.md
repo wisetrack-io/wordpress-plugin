@@ -6,6 +6,17 @@ All notable changes to WiseTrack for WordPress. The format follows
 
 ## [Unreleased]
 
+## [1.2.1] — 2026-12-04
+
+### Changed
+
+- WiseTrack Web SDK updated from 2.4.0 to 2.5.0.
+- The Web SDK keeps sandbox data, browser storage, and queued requests separate from production.
+
+### Fixed
+
+- The admin connection test uses temporary browser storage and preserves existing tracking data.
+
 ## [1.2.0] — unreleased
 
 Bundles WiseTrack Web SDK 2.4.0.
@@ -111,6 +122,7 @@ First stable release (bundles WiseTrack Web SDK 2.3.0).
 - `/woo/cart-summary` is rate limited; settings imports are capped at 2 MB and 1000 rules.
 
 [Unreleased]: https://github.com/wisetrack-io/wordpress-plugin/releases
+[1.2.1]: https://github.com/wisetrack-io/wordpress-plugin/releases/tag/v1.2.1
 [1.2.0]: https://github.com/wisetrack-io/wordpress-plugin/releases/tag/v1.2.0
 [1.1.0]: https://github.com/wisetrack-io/wordpress-plugin/releases/tag/v1.1.0
 [1.0.1]: https://github.com/wisetrack-io/wordpress-plugin/releases/tag/v1.0.1

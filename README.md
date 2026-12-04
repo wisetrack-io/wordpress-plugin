@@ -1,6 +1,6 @@
 # WiseTrack for WordPress
 
-> **Plugin version:** 1.2.0 · **Bundled SDK:** WiseTrack Web SDK 2.4.0 · **Requires:** WordPress 6.2+, PHP 7.4+ (WooCommerce 8.0+ for shop tracking) · **License:** GPL-2.0-or-later
+> **Plugin version:** 1.2.1 · **Bundled SDK:** WiseTrack Web SDK 2.5.0 · **Requires:** WordPress 6.2+, PHP 7.4+ (WooCommerce 8.0+ for shop tracking) · **License:** GPL-2.0-or-later
 >
 > 🇮🇷 نسخهٔ فارسی: [`README.fa.md`](README.fa.md)
 
@@ -994,7 +994,7 @@ Settings carry a schema version (`Schema::VERSION`, currently **4**). The instal
 | Version | Change |
 |---|---|
 | 1 → 2 | Site search and 404 moved from `smart_events.search` / `page_not_found` (0.1 builds) to the `wordpress` integration. |
-| 2 → 3 | Currency map target `EHT` → `ETH` (1.0.1). |
+| 2 → 3 | Currency map targets updated (1.0.1). |
 | 3 → 4 | Site search and 404 moved back to `smart_events.search` / `page_not_found` (on when the WordPress integration sent them; custom names are not kept). Event rules: `label` + `notes` → `description` (when read, also for imported files) (1.1.0). |
 
 ```php
@@ -1022,7 +1022,7 @@ add_filter( 'wisetrack_migrate_settings', function ( $settings, $from ) {
 | | Environment mismatch | Panel and plugin both on Sandbox, or both on Production |
 | | Waiting for consent | Accept the banner; `WiseTrackWP.status()` returns `waiting_consent` |
 | | Domain not registered | Register it for the app (`Application not found`) |
-| `WiseTrackWP` is undefined | Excluded path/role, *Do not track*, builder preview URL, or an optimizer removed the script | Check exclusions; enable *Optimization plugin compatibility*; clear caches |
+| `WiseTrackWP` is undefined | Excluded role, *Do not track*, builder preview URL, or an optimizer removed the script (excluded paths still load it) | Check exclusions; enable *Optimization plugin compatibility*; clear caches |
 | Status `blocked` | Ad blocker / privacy extension or CSP | Test without extensions; add `*.wisetrack.io` to `connect-src` |
 | Old rules still run | Page or CDN cache | Purge the CDN (supported page caches are purged automatically) |
 | Event missing or renamed | Sanitizer normalized or dropped it | Debug overlay shows before/after and the drop reason |
@@ -1107,7 +1107,7 @@ Other environments: `node bin/wp-env-matrix.mjs 'WordPress/WordPress#6.2' 7.4 no
 ### 21.5 Versions and release
 
 ```bash
-bin/sync-sdk.sh 2.4.0                              # refresh the bundled SDK (published npm package only)
+bin/sync-sdk.sh 2.5.0                              # refresh the bundled SDK (published npm package only)
 bin/bump-version.sh --plugin 1.0.2 --sdk 2.3.3     # bump plugin and/or SDK version everywhere
 bin/build-zip.sh private                           # or: wporg → dist/wisetrack-<version>-<flavor>.zip
 bin/release.sh                                     # checks, both zips, publish to GitHub Releases
