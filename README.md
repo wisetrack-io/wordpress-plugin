@@ -1,6 +1,6 @@
 # WiseTrack for WordPress
 
-> **Plugin version:** 1.2.1 · **Bundled SDK:** WiseTrack Web SDK 2.5.0 · **Requires:** WordPress 6.2+, PHP 7.4+ (WooCommerce 8.0+ for shop tracking) · **License:** GPL-2.0-or-later
+> **Plugin version:** 1.2.2 · **Bundled SDK:** WiseTrack Web SDK 2.5.1 · **Requires:** WordPress 6.2+, PHP 7.4+ (WooCommerce 8.0+ for shop tracking) · **License:** GPL-2.0-or-later
 >
 > 🇮🇷 نسخهٔ فارسی: [`README.fa.md`](README.fa.md)
 
@@ -1107,7 +1107,7 @@ Other environments: `node bin/wp-env-matrix.mjs 'WordPress/WordPress#6.2' 7.4 no
 ### 21.5 Versions and release
 
 ```bash
-bin/sync-sdk.sh 2.5.0                              # refresh the bundled SDK (published npm package only)
+bin/sync-sdk.sh 2.5.1                              # refresh the bundled SDK (published npm package only)
 bin/bump-version.sh --plugin 1.0.2 --sdk 2.3.3     # bump plugin and/or SDK version everywhere
 bin/build-zip.sh private                           # or: wporg → dist/wisetrack-<version>-<flavor>.zip
 bin/release.sh                                     # checks, both zips, publish to GitHub Releases

@@ -4,7 +4,7 @@ Tags: analytics, attribution, woocommerce, events, tracking
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -97,6 +97,9 @@ The plugin's own script is under 12 KB gzipped, loads with `defer` in the footer
 8. The admin in Persian (right-to-left).
 
 == Changelog ==
+
+= 1.2.2 =
+* Bundles WiseTrack Web SDK 2.5.1, which improved event timestamp accuracy and session tracking when device clocks change or requests are delayed.
 
 = 1.2.1 =
 * Bundles WiseTrack Web SDK 2.5.0, which separates sandbox data, browser storage, and queued requests from production.
